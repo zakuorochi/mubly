@@ -52,16 +52,16 @@
             <label>Fondo máx. por silla (cm)<input type="number" id="depth" min="1" max="1000" step="0.5" placeholder="60"></label>
           </div>
         </details>
-        <div id="photo-preview" class="photo-preview" hidden><img id="photo-img" alt="Foto adjunta del ambiente"><div><b>Foto seleccionada</b><small>Se enviará a DeepSeek solo al pulsar enviar.</small></div><button type="button" id="remove-photo" aria-label="Quitar foto">×</button></div>
+        <div id="photo-preview" class="photo-preview" hidden><img id="photo-img" alt="Foto adjunta del ambiente"><div><b>Foto seleccionada</b><small>Se enviará a Runware (DeepSeek) solo al pulsar enviar.</small></div><button type="button" id="remove-photo" aria-label="Quitar foto">×</button></div>
         <div class="input-row">
           <label class="attach" for="photo-input" title="Adjuntar foto" aria-label="Adjuntar foto">＋<input id="photo-input" type="file" accept="image/jpeg,image/png,image/webp" hidden></label>
           <textarea id="message" rows="2" maxlength="1800" placeholder="Cuéntame qué tienes en mente…" aria-label="Mensaje" autocomplete="off"></textarea>
           <button id="send" class="send" type="submit" aria-label="Enviar mensaje">Enviar <span>↗</span></button>
         </div>
-        <p class="privacy">No se generan imágenes. Si adjuntas una foto, se comparte con DeepSeek para analizarla.</p>
+        <p class="privacy">No se generan imágenes. Si adjuntas una foto, se comparte con Runware (DeepSeek) para analizarla.</p>
       </form>
       <div class="diagnostics">
-        <span id="telemetry">Modelo: DeepSeek Flash</span>
+        <span id="telemetry">Modelo: DeepSeek V4.1 Flash · Runware</span>
         <button type="button" id="export-btn">Guardar prueba</button>
       </div>
     </section>
@@ -78,7 +78,7 @@
   <dialog id="access-dialog">
     <form method="dialog" class="access-card">
       <h2>Acceso al piloto</h2>
-      <p>Si configuraste una clave de acceso en el servidor, introdúcela aquí. No es tu API key de DeepSeek.</p>
+      <p>Si configuraste una clave de acceso en el servidor, introdúcela aquí. No es tu API key de Runware.</p>
       <label>Clave del piloto<input type="password" id="pilot-token" autocomplete="off" placeholder="Clave de acceso"></label>
       <div class="dialog-actions"><button value="cancel" class="quiet">Cancelar</button><button value="ok" class="primary">Usar clave</button></div>
     </form>

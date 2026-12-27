@@ -1,4 +1,4 @@
-# AISHA: evaluación de versatilidad (DeepSeek)
+# AISHA: evaluación de versatilidad (DeepSeek V4.1 Flash vía Runware)
 
 Empezar cada bloque con Nueva charla para evitar mezclar preferencias. Después, buscar continuidad en turnos consecutivos. Guardar las pruebas para comparar otros modelos en el futuro.
 

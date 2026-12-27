@@ -87,16 +87,16 @@ $('access-btn').addEventListener('click',()=>{$('pilot-token').value=state.token
 $('access-dialog').addEventListener('close',()=>{if($('access-dialog').returnValue==='ok'){state.token=$('pilot-token').value;$('pilot-token').value='';error('')}else $('pilot-token').value=''});
 $('reset-btn').addEventListener('click',()=>{
  if(state.busy)return;state.history=[];state.turns=[];state.requirements={};$('messages').replaceChildren(welcome);welcome.hidden=false;
- $('message').value='';for(const id of ['budget','qty','width','depth'])$(id).value='';clearPhoto();constraintLabel();error('');$('telemetry').textContent='Modelo: DeepSeek Flash';showTab(false);
+ $('message').value='';for(const id of ['budget','qty','width','depth'])$(id).value='';clearPhoto();constraintLabel();error('');$('telemetry').textContent='Modelo: DeepSeek V4.1 Flash · Runware';showTab(false);
 });
 $('export-btn').addEventListener('click',()=>{
- const doc={modelo:'deepseek-flash',exportado:new Date().toISOString(),notas:'Sin fotos ni credenciales. Los resultados de una evaluación son observaciones del piloto.',turnos:state.turns};
+ const doc={modelo:statusInfo.model||'deepseek:v4.1@flash-1214',proveedor:'runware',exportado:new Date().toISOString(),notas:'Sin fotos ni credenciales. Los resultados de una evaluación son observaciones del piloto.',turnos:state.turns};
  const u=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='AISHA_prueba_'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);
 });
 $('chat-form').addEventListener('submit',async e=>{
  e.preventDefault();if(state.busy)return;const text=$('message').value.trim();const photo=state.photo;if(!text&&!photo){error('Escribe un mensaje o adjunta una foto.');return}
  if(statusInfo.requiresToken){error('Falta configurar AISHA_PILOT_TOKEN en el servidor.');return}
- if(statusInfo.configured===false){error('Configura DEEPSEEK_API_KEY en el servidor para probar el agente. El catálogo sigue disponible.');return}
+ if(statusInfo.configured===false){error('Configura RUNWARE_API_KEY en el servidor para probar el agente. El catálogo sigue disponible.');return}
  if(statusInfo.protected&&!state.token){$('access-btn').click();return}
  state.busy=true;$('send').disabled=true;$('reset-btn').disabled=true;error('');
  const pending=message('user',text||'Foto del ambiente',photo);
@@ -113,7 +113,7 @@ $('chat-form').addEventListener('submit',async e=>{
   state.history.push({role:'user',content:(text||'Analiza la foto del ambiente.')+(photo?' [Foto adjunta analizada]':'')},{role:'assistant',content:data.reply+'\n'+recs.map(x=>x.producto?.nombre+' (SKU '+x.sku+')').join('; ')});
   state.turns.push({pregunta:text||'Foto del ambiente',fotoAdjunta:!!photo,respuesta:data.reply,restricciones:data.requirements,sku:recs.map(x=>x.sku),motivos:recs.map(x=>x.motivo),compatibles:data.eligibleCount,descartados:data.rejected,uso:data.usage,latenciaMs:data.latencyMs,fecha:new Date().toISOString()});
   $('message').value='';clearPhoto();updateStatus(true);
-  $('telemetry').textContent='DeepSeek Flash · '+(data.latencyMs/1000).toFixed(1)+' s · '+(data.usage?.total||0)+' tokens · '+data.eligibleCount+' compatibles';
+  $('telemetry').textContent='DeepSeek V4.1 Flash · Runware · '+(data.latencyMs/1000).toFixed(1)+' s · '+(data.usage?.total||0)+' tokens · '+data.eligibleCount+' compatibles'+(typeof data.usage?.costUsd==='number'?' · US$ '+data.usage.costUsd.toFixed(6):'');
  }catch(err){
   wait.remove();pending.remove();if(state.history.length===0)welcome.hidden=false;error(err.message||'Error al consultar DeepSeek.');
  }finally{state.busy=false;$('send').disabled=false;$('reset-btn').disabled=false;scroll()}
