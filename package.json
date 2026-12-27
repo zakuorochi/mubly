@@ -1,16 +1,12 @@
 {
-  "name": "mubly-site-ai-beta",
-  "version": "1.0.0",
+  "name": "aisha-piloto-deepseek",
+  "version": "0.1.0",
   "private": true,
-  "description": "Beta app for Mubly using Vercel Serverless Functions",
-  "type": "module", 
+  "type": "module",
+  "engines": {"node": ">=22"},
   "scripts": {
-    "start": "echo 'Frontend is static' && exit 0"
-  },
-  "engines": {
-    "node": ">=18.x"
-  },
-  "devDependencies": {
-    "vercel": "^32.0.0"
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test test/*.test.js",
+    "build": "node scripts-build.mjs"
   }
 }

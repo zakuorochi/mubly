@@ -1,0 +1,2152 @@
+{
+  "nombre": "AISHA · Piloto sillas",
+  "version": "0.1",
+  "origen": "AR Engine, sección Sillas de Comedor de Falabella Perú",
+  "fechaCatalogo": "2026-12-27",
+  "aviso": "Precios y disponibilidad observados en la consulta; no son verificación en tiempo real ni cantidad física. Imágenes y fichas originales de Falabella. Matriz técnica de la ficha; sin análisis visual IA previo.",
+  "items": [
+    {
+      "sku": "17763982",
+      "nombre": "Silla de Comedor Vintage",
+      "marca": "ZIYAZ",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 249,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:54:40.139Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/17763982/silla-de-comedor-vintage/17763982",
+      "imagen": "https://media.falabella.com/falabellaPE/17763982_1/public",
+      "productoId": "17763982",
+      "oferta": "17763982",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 36.0,
+          "alto": 84.0,
+          "profundidad": 36.0
+        },
+        "superficieHuellaCm2": 1296.0,
+        "color": "Negro",
+        "colorVariante": null,
+        "colorFicha": "Negro",
+        "colorConflicto": false,
+        "material": "Metal",
+        "tapiz": "Sin tapiz",
+        "patas": "Metal",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "Vintage",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "La silla de comedor Vintage ZIYAZ eleva el estilo de tu hogar con su diseño atemporal. Su duradera fabricación en metal asegura una larga vida útil para acompañarte cada día. Disfruta de un mueble de calidad, totalmente ensamblado, listo para usar al instante. Con unas dimensiones de 84 cm de alto y 36 cm de profundidad, se adapta perfectamente a tu espacio. Este versátil asiento, con patas de metal, es un complemento ideal para tus comidas diarias. Tu comedor lucirá un estilo único y sofisticado con este elegante elemento. Aporta un toque clás"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Sin tapiz"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Metal"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Metal"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "Vintage"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Perú"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Negro"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "36 cm"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "84 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "36 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "883481521",
+      "nombre": "Silla De Comedor New Rivera",
+      "marca": "BASEMENT HOME",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 399.9,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:54:42.588Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883481521/silla-de-comedor-new-rivera/883481521",
+      "imagen": "https://media.falabella.com/falabellaPE/883481521_1/public",
+      "productoId": "883481521",
+      "oferta": "883481521",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 46.0,
+          "alto": 89.0,
+          "profundidad": 46.0
+        },
+        "superficieHuellaCm2": 2116.0,
+        "color": "Madera",
+        "colorVariante": null,
+        "colorFicha": "Madera",
+        "colorConflicto": false,
+        "material": "Madera Álamo",
+        "tapiz": "Rattan",
+        "patas": "Madera",
+        "caracteristicas": "Requiere armado",
+        "ensamblado": null,
+        "modelo": "New Rivera",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "La silla de comedor BASEMENT HOME New Rivera transformará tus espacios con un toque de elegancia natural. Fabricada con madera de álamo y un tapiz de rattan, esta silla de 89 cm de alto y 46 cm de ancho, te brinda durabilidad y un soporte firme para tus reuniones. Su diseño atemporal se adapta a cualquier decoración, ofreciéndote comodidad y estilo para disfrutar de cada comida en un ambiente cálido y acogedor. Disfruta de la resistencia y belleza de la madera de álamo que conforma su estructura. Relájate con el tapiz de rattan que ofrece un as"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Rattan"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera Álamo"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "New Rivera"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "China"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Requiere armado"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "46 cm"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "89 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "46 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "882728026",
+      "nombre": "Silla de Comedor Fuji de Madera",
+      "marca": "BASEMENT HOME",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 499,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:54:45.034Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/prod17900355/silla-de-comedor-fuji-de-madera/882728026",
+      "imagen": "https://media.falabella.com/falabellaPE/882728026_01/public",
+      "productoId": "prod17900355",
+      "oferta": "882728026",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 63.0,
+          "alto": 77.0,
+          "profundidad": 54.0
+        },
+        "superficieHuellaCm2": 3402.0,
+        "color": "Beige",
+        "colorVariante": "Beige",
+        "colorFicha": null,
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Sin tapiz",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "Fuji",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "La silla de comedor Fuji de BASEMENT HOME te ofrece el complemento ideal para tus reuniones. Fabricada completamente en madera, esta silla es duradera y resistente, manteniendo su atractivo por mucho tiempo. Su diseño moderno y su altura de 77 cm se adaptan perfectamente a tu mesa de comedor. Además, viene totalmente ensamblada, lista para disfrutar desde el primer momento, brindándote una experiencia de uso cómoda y sin complicaciones. Disfruta de un diseño elegante que realza la estética de tu comedor gracias a su construcción en madera. Apro"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Sin tapiz"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "Fuji"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "China"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "63 cm"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "77 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "54 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        }
+      ],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "883333405",
+      "nombre": "Silla De Comedor Chevronet",
+      "marca": "BASEMENT HOME",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 699,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:54:47.468Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883333405/silla-de-comedor-chevronet/883333405",
+      "imagen": "https://media.falabella.com/falabellaPE/883333405_005/public",
+      "productoId": "883333405",
+      "oferta": "883333405",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 57.0,
+          "alto": 80.0,
+          "profundidad": 59.0
+        },
+        "superficieHuellaCm2": 3363.0,
+        "color": "Madera",
+        "colorVariante": null,
+        "colorFicha": "Madera",
+        "colorConflicto": false,
+        "material": "Madera caoba",
+        "tapiz": "Tela",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "Chevronet",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "La Silla De Comedor Chevronet BASEMENT HOME es la elección perfecta para transformar tu espacio con un toque de elegancia y funcionalidad. Fabricada con robusta madera caoba y tapizada en tela de alta calidad, esta silla te brinda un asiento confortable y duradero. Su diseño, totalmente ensamblado, te permite disfrutarla desde el primer momento, añadiendo calidez y estilo a tus reuniones familiares o cenas especiales. Con 80 cm de alto, 57 cm de ancho y 59 cm de profundidad, se integra armoniosamente en cualquier ambiente de comedor, convirtién"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera caoba"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "Chevronet"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Indonesia"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "57 cm"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "80 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "59 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        }
+      ],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "883026940",
+      "nombre": "Silla de Comedor Milan",
+      "marca": "BASEMENT HOME",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 699,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:54:49.774Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/prod17710085/silla-de-comedor-milan/883026940",
+      "imagen": "https://media.falabella.com/falabellaPE/883026940_1/public",
+      "productoId": "prod17710085",
+      "oferta": "883026940",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 66.0,
+          "alto": 85.0,
+          "profundidad": 57.0
+        },
+        "superficieHuellaCm2": 3762.0,
+        "color": "Beige",
+        "colorVariante": "Beige",
+        "colorFicha": null,
+        "colorConflicto": false,
+        "material": "Metal",
+        "tapiz": null,
+        "patas": "Metal",
+        "caracteristicas": "Requiere armado",
+        "ensamblado": "Listo para ensamblar",
+        "modelo": "Milan",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Renueva tu espacio con la silla de comedor Milan, un mueble de BASEMENT HOME que fusiona estilo y resistencia para transformar cada comida en una experiencia placentera. Su estructura de metal garantiza una durabilidad excepcional y un soporte firme para el uso diario. Además, llega lista para ensamblar, facilitando su instalación en tu hogar. Con un diseño versátil y acabados de calidad, esta silla es el complemento perfecto para tu comedor, brindándote confort y un toque moderno en cada reunión familiar o con amigos. Disfruta de una base esta"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Metal"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Metal"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "Milan"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "China"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Requiere armado"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "66 cm"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Listo para ensamblar"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "85 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "57 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        }
+      ],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "883481608",
+      "nombre": "Silla De Comedor Olivia",
+      "marca": "BASEMENT HOME",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 699,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:54:52.028Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883481608/silla-de-comedor-olivia/883481608",
+      "imagen": "https://media.falabella.com/falabellaPE/883481608_005/public",
+      "productoId": "883481608",
+      "oferta": "883481608",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 54.5,
+          "alto": 85.0,
+          "profundidad": 63.5
+        },
+        "superficieHuellaCm2": 3460.75,
+        "color": null,
+        "colorVariante": null,
+        "colorFicha": null,
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Tela",
+        "patas": "Madera",
+        "caracteristicas": "Patas desmontables,Antideslizante",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "Olivia",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Dale un toque de elegancia y confort a tu comedor con la Silla Olivia de Basement Home. Diseñada para complementar cualquier estilo moderno, esta silla no solo ofrece un asiento cómodo, sino que también añade un toque de sofisticación a tu hogar. Su estructura de madera proporciona durabilidad y estabilidad, mientras que su tapiz de tela suave al tacto invita a disfrutar de largas sobremesas en compañía. Disfruta de la comodidad y el estilo que mereces con esta pieza clave para tu comedor. Disfruta de una postura correcta gracias a su altura de"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "Olivia"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "China"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Patas desmontables,Antideslizante"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "54.5 cm"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "85 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "63.5 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "883672010",
+      "nombre": "Silla de Comedor Como",
+      "marca": "BASEMENT HOME",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 699,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:54:54.608Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883672010/silla-de-comedor-como/883672010",
+      "imagen": "https://media.falabella.com/falabellaPE/883672010_2/public",
+      "productoId": "883672010",
+      "oferta": "883672010",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 54.0,
+          "alto": 81.0,
+          "profundidad": 62.0
+        },
+        "superficieHuellaCm2": 3348.0,
+        "color": "Gris",
+        "colorVariante": null,
+        "colorFicha": "Gris",
+        "colorConflicto": false,
+        "material": "Metal",
+        "tapiz": "Tela",
+        "patas": "Metal",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "Como",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "La silla de comedor BASEMENT HOME Como es la elección perfecta para transformar tus espacios, ofreciéndote un diseño moderno y una funcionalidad excepcional. Confeccionada con metal duradero, esta silla te asegura estabilidad y una larga vida útil, ideal para el uso diario en tu hogar. Su tapiz de tela en un elegante color gris complementa cualquier decoración, brindándote un confort insuperable en cada comida o reunión. Totalmente ensamblada, podrás disfrutarla desde el primer momento, añadiendo un toque de sofisticación y comodidad a tu comed"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Detalle de la garantía",
+          "valor": "6 meses"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Metal"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Metal"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "Como"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "China"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Gris"
+        },
+        {
+          "nombre": "Garantía del proveedor",
+          "valor": "6 meses"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "54 cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Baja"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "81 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "62 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        },
+        {
+          "nombre": "Incluye",
+          "valor": "1 silla"
+        }
+      ],
+      "especificacionesVariante": [
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        }
+      ],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "883672044",
+      "nombre": "Silla de Comedor Opal",
+      "marca": "BASEMENT HOME",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 799,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:54:57.235Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883672044/silla-de-comedor-opal/883672044",
+      "imagen": "https://media.falabella.com/falabellaPE/883672044_01/public",
+      "productoId": "883672044",
+      "oferta": "883672044",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 58.0,
+          "alto": 77.0,
+          "profundidad": 58.5
+        },
+        "superficieHuellaCm2": 3393.0,
+        "color": "Gris",
+        "colorVariante": null,
+        "colorFicha": "Gris",
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Tela",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "Opal",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "La silla de comedor Opal te ofrece un elemento funcional para tus espacios con un estilo atemporal. Su duradero material de madera asegura una larga vida útil en tu hogar. Disfruta de la comodidad que proporciona su tapiz de tela, ideal para largas conversaciones. Con 77 cm de alto, esta silla se adapta perfectamente a tu mesa de comedor. El tipo de ensamblado totalmente montado facilita su uso inmediato al llegar a tu hogar. Esta silla gris te invita a compartir momentos especiales alrededor de la mesa. Disfruta de una silla lista para usar, y"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Detalle de la garantía",
+          "valor": "6 meses"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "Opal"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "China"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Gris"
+        },
+        {
+          "nombre": "Garantía del proveedor",
+          "valor": "6 meses"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "58 cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Baja"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "77 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "58.5 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        },
+        {
+          "nombre": "Incluye",
+          "valor": "1 silla"
+        }
+      ],
+      "especificacionesVariante": [
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        }
+      ],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "883672074",
+      "nombre": "Silla de Comedor Velora",
+      "marca": "BASEMENT HOME",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 699,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:54:59.602Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883672074/silla-de-comedor-velora/883672074",
+      "imagen": "https://media.falabella.com/falabellaPE/883672074_1/public",
+      "productoId": "883672074",
+      "oferta": "883672074",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 52.0,
+          "alto": 83.0,
+          "profundidad": 53.0
+        },
+        "superficieHuellaCm2": 2756.0,
+        "color": "Gris",
+        "colorVariante": null,
+        "colorFicha": "Gris",
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Tela",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "Velora",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Añade un toque de estilo y confort a tu hogar con la silla de comedor Velora de BASEMENT HOME, diseñada para complementar cualquier ambiente con su sofisticación. Fabricada con madera duradera y tapizada en tela color gris, esta silla garantiza resistencia y un acabado acogedor para tus espacios. Su diseño moderno y su construcción totalmente ensamblada te permiten disfrutarla desde el primer momento, convirtiéndola en la opción ideal para compartir momentos inolvidables en tu comedor o en cualquier rincón especial de tu casa. Disfruta de una p"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Detalle de la garantía",
+          "valor": "6 meses"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "Velora"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "China"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Gris"
+        },
+        {
+          "nombre": "Garantía del proveedor",
+          "valor": "6 meses"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "52 cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Baja"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "83 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "53 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        },
+        {
+          "nombre": "Incluye",
+          "valor": "1 silla"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "883672132",
+      "nombre": "Silla de Comedor Solea",
+      "marca": "BASEMENT HOME",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 899,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:01.937Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/883672132/silla-de-comedor-solea/883672132",
+      "imagen": "https://media.falabella.com/falabellaPE/883672132_1/public",
+      "productoId": "883672132",
+      "oferta": "883672132",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 52.0,
+          "alto": 85.0,
+          "profundidad": 58.0
+        },
+        "superficieHuellaCm2": 3016.0,
+        "color": "Beige",
+        "colorVariante": null,
+        "colorFicha": "Beige",
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Tela",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "Solea",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "La silla de comedor Solea de BASEMENT HOME te ofrece el complemento perfecto para tu hogar, combinando estilo y funcionalidad en un solo elemento. Fabricada con madera, garantiza durabilidad y resistencia para el uso diario, mientras que su tapiz de tela en un elegante color beige añade un toque de sofisticación a tu espacio. Además, llega totalmente ensamblada, lo que facilita su incorporación inmediata sin complicaciones. Disfruta de un mobiliario que eleva la estética de tus reuniones y comidas familiares. Confort garantizado gracias a su ma"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Detalle de la garantía",
+          "valor": "6 meses"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "Solea"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "China"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Beige"
+        },
+        {
+          "nombre": "Garantía del proveedor",
+          "valor": "6 meses"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "52 cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Baja"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "85 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "58 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        },
+        {
+          "nombre": "Incluye",
+          "valor": "1 silla"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770190690",
+      "nombre": "Silla De Comedor Pali",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 789,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:04.076Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/770190690/silla-comedor-pali-light-brown/770190690",
+      "imagen": "https://media.falabella.com/falabellaPE/770190690_1/public",
+      "productoId": "770190690",
+      "oferta": "770190690",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 57.0,
+          "alto": 76.0,
+          "profundidad": 56.0
+        },
+        "superficieHuellaCm2": 3192.0,
+        "color": "Marrón claro",
+        "colorVariante": null,
+        "colorFicha": "Marrón claro",
+        "colorConflicto": false,
+        "material": "Madera Caucho",
+        "tapiz": null,
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "190690",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Un poco estilo Windsor y un poco estilo escandinavo, la silla de comedor Pali combina dos diseños clásicos para crear una pieza elegante y atemporal para el comedor. Fabricada en madera maciza certificada FSC® procedente de bosques gestionados de forma sostenible, destaca por su respaldo curvo con barrotes, que se refleja armoniosamente en las patas cónicas y las barras de refuerzo. Su acabado con cepillado medio y un suave lavado gris sobre un tinte marrón claro realza la belleza natural de la madera y aporta una apariencia cálida y sofisticad"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera Caucho"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "190690"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Tailandia"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Marrón claro"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "57cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Fácil"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "76cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "56cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770296572",
+      "nombre": "Silla de Comedor Ana Terciopelo",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 1099,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:06.332Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/770296572/silla-de-comedor-ana-terciopelo/770296572",
+      "imagen": "https://media.falabella.com/falabellaPE/770296572_1/public",
+      "productoId": "770296572",
+      "oferta": "770296572",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 51.0,
+          "alto": 85.0,
+          "profundidad": 61.0
+        },
+        "superficieHuellaCm2": 3111.0,
+        "color": "Camel",
+        "colorVariante": "Camel",
+        "colorFicha": "Camel",
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Terciopelo",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "296572",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": "No aplica",
+        "descripcion": "Silla de Comedor Ana Terciopelo"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Detalle de la garantía",
+          "valor": "La garantía se ajusta a nuestras políticas de cambios y devoluciones."
+        },
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Terciopelo"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "296572"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "China"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Camel"
+        },
+        {
+          "nombre": "Peso máximo soportado",
+          "valor": "No aplica"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "51cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Baja"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "85cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "61cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        }
+      ],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770669531",
+      "nombre": "Silla De Comedor Nord Ivory Madera Natural",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 1029,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:08.762Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/770669531/silla-comedor-nord-natural-ivory/770669531",
+      "imagen": "https://media.falabella.com/falabellaPE/770669531_1/public",
+      "productoId": "770669531",
+      "oferta": "770669531",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 51.0,
+          "alto": 84.5,
+          "profundidad": 46.0
+        },
+        "superficieHuellaCm2": 2346.0,
+        "color": "Ivory",
+        "colorVariante": null,
+        "colorFicha": "Ivory",
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Tela",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "669531",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Esta elegante y versátil silla de comedor combina un estilo clásico y contemporáneo que se adapta fácilmente a una amplia variedad de mesas y espacios. Su diseño de líneas limpias realza la belleza del tapizado, mientras que el asiento acolchado ofrece una sensación suave y confortable con el soporte necesario para el uso diario. Las patas cilíndricas de madera con perfil cónico aportan ligereza visual y refuerzan la estética moderna y refinada de la colección Nord. Fabricada con madera maciza certificada FSC® procedente de bosques gestionados "
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "No aplica"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "669531"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Camboya"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Ivory"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "51cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Fácil"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "84.5cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "46cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770669580",
+      "nombre": "Silla De Comedor Nord Mushroom Madera Natural",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 1029,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:11.183Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/770669580/silla-comedor-nord-natural-mushroom/770669580",
+      "imagen": "https://media.falabella.com/falabellaPE/770669580_1/public",
+      "productoId": "770669580",
+      "oferta": "770669580",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 51.0,
+          "alto": 84.5,
+          "profundidad": 46.0
+        },
+        "superficieHuellaCm2": 2346.0,
+        "color": "Mushroom",
+        "colorVariante": null,
+        "colorFicha": "Mushroom",
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Tela",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "669580",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Esta elegante y versátil silla de comedor combina un estilo clásico y contemporáneo que se adapta fácilmente a una amplia variedad de mesas y espacios. Su diseño de líneas limpias y depuradas realza la belleza del tapizado, mientras que el asiento acolchado ofrece una sensación suave y confortable con el soporte necesario para el uso diario. Las patas cilíndricas de madera con perfil cónico aportan ligereza visual y refuerzan la estética moderna de la colección Nord. Fabricada con madera maciza certificada FSC® procedente de bosques gestionados"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "No aplica"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "669580"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Camboya"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "51cm"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Mushroom"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "84.5cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Fácil"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "46cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770592311",
+      "nombre": "Silla De Comedor Astrid Tapizada De Ratán",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 1599,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:13.733Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/770592311/silla-de-comedor-astrid-tapizada-de-ratan/770592311",
+      "imagen": "https://media.falabella.com/falabellaPE/770592311_1/public",
+      "productoId": "770592311",
+      "oferta": "770592311",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 52.0,
+          "alto": 86.0,
+          "profundidad": 59.0
+        },
+        "superficieHuellaCm2": 3068.0,
+        "color": "Ratán",
+        "colorVariante": null,
+        "colorFicha": "Ratán",
+        "colorConflicto": false,
+        "material": "Rattán",
+        "tapiz": "Tela",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "592311",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Silla De Comedor Astrid Tapizada De Ratán"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Criterios de Sostenibilidad",
+          "valor": "Producción Sustentable"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Rattán"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "592311"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Vietnam"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Ratán"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "52 cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Fácil"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "86 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "59 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770494671",
+      "nombre": "Silla De Comedor Ayres",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 3049,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:16.199Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/770494671/silla-de-comedor-ayers/770494671",
+      "imagen": "https://media.falabella.com/falabellaPE/770494671_1/public",
+      "productoId": "770494671",
+      "oferta": "770494671",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 47.0,
+          "alto": 86.0,
+          "profundidad": 47.0
+        },
+        "superficieHuellaCm2": 2209.0,
+        "color": "Camel",
+        "colorVariante": null,
+        "colorFicha": "Camel",
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Cuero",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "494671",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Su elegante silueta destaca por el respaldo ligeramente curvado, tipo camel invertido, y por sus estilizadas patas de madera de fresno, que aportan ligereza visual y sofisticación. Diseñada para brindar comodidad durante largas sobremesas, cuenta con un asiento acolchado que ofrece un equilibrio ideal entre soporte y confort. El tapizado en cuero resalta la belleza natural del material, con sutiles marcas y variaciones que aportan carácter y autenticidad a cada pieza. La combinación de su estructura refinada y la riqueza de sus materiales convi"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Detalle de la garantía",
+          "valor": "La garantía se ajusta a nuestras políticas de cambios y devoluciones."
+        },
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Cuero"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "494671"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Estados Unidos"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Camel"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "47cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Baja"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "86cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "47cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770139280",
+      "nombre": "Silla De Comedor Via Toffee",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 2019,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:18.503Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/770139280/silla-comedor-via-covet-toffee/770139280",
+      "imagen": "https://media.falabella.com/falabellaPE/770139280_1/public",
+      "productoId": "770139280",
+      "oferta": "770139280",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 46.0,
+          "alto": 77.5,
+          "profundidad": 56.0
+        },
+        "superficieHuellaCm2": 2576.0,
+        "color": "Camel",
+        "colorVariante": null,
+        "colorFicha": "Camel",
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Tela",
+        "patas": "Madera",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "139280",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Inspirada en el mobiliario italiano vintage, la silla de comedor Via aporta una estética escultural y sofisticada que evoca el estilo de una galería de diseño. Su estructura de nogal de origen sostenible destaca por sus elegantes líneas fluidas y detalles orgánicos, creando una silueta distintiva donde el asiento entrecruzado y las patas traseras alargadas aportan ligereza visual, carácter y refinamiento artesanal. El respaldo curvo de forma ovalada ofrece una sensación envolvente, mientras que el asiento acolchado brinda una comodidad excepcio"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "No aplica"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "139280"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Vietnam"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Camel"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "46cm"
+        },
+        {
+          "nombre": "Dificultad de armado",
+          "valor": "Baja"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "77.5cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "56cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770339422",
+      "nombre": "Silla De Comedor Brussels",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 1499,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:20.937Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/770339422/silla-de-comedor-brussels/770339422",
+      "imagen": "https://media.falabella.com/falabellaPE/770339422_1/public",
+      "productoId": "770339422",
+      "oferta": "770339422",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 57.0,
+          "alto": 78.0,
+          "profundidad": 51.0
+        },
+        "superficieHuellaCm2": 2907.0,
+        "color": "Beige",
+        "colorVariante": null,
+        "colorFicha": "Beige",
+        "colorConflicto": false,
+        "material": null,
+        "tapiz": "Tela",
+        "patas": "Acero",
+        "caracteristicas": "Duradero",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "339422",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Silla De Comedor Brussels"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Tela"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Acero"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "339422"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "India"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Beige"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "57cm"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "78cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "51cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        }
+      ],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770421778",
+      "nombre": "Silla De Comedor Juni",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 1999,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:23.098Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/prod18520109/silla-de-comedor-juni/770421778",
+      "imagen": "https://media.falabella.com/falabellaPE/770421778_01/public",
+      "productoId": "prod18520109",
+      "oferta": "770421778",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 47.0,
+          "alto": 84.0,
+          "profundidad": 57.0
+        },
+        "superficieHuellaCm2": 2679.0,
+        "color": "Negro",
+        "colorVariante": "Negro",
+        "colorFicha": null,
+        "colorConflicto": false,
+        "material": "Madera",
+        "tapiz": "Sin tapiz",
+        "patas": "Madera",
+        "caracteristicas": "Duradero,Patas desmontables",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "421778",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Silla De Comedor Juni"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Condicion del producto",
+          "valor": "Nuevo"
+        },
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Sin tapiz"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Nivelación de altura",
+          "valor": "No"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "421778"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Italia"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Duradero,Patas desmontables"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "47cm"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "84cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "57cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    },
+    {
+      "sku": "770515093",
+      "nombre": "Silla de Comedor Lowe Bone de Cuero Blanco con Patas de Madera",
+      "marca": "CRATE & BARREL",
+      "vendedor": "FALABELLA_PERU",
+      "categoria": "silla_comedor",
+      "precio": 1229,
+      "moneda": "PEN",
+      "unidadVenta": "silla individual",
+      "estadoStock": "disponible_en_consulta",
+      "fechaVerificacion": "2026-12-27T19:55:25.480Z",
+      "url": "https://www.falabella.com.pe/falabella-pe/product/770515093/silla-de-comedor-lowe-bone-de-cuero-blanco-con-patas-de-madera/770515093",
+      "imagen": "https://media.falabella.com/falabellaPE/770515093_01/public",
+      "productoId": "770515093",
+      "oferta": "770515093",
+      "matriz": {
+        "dimensionesCm": {
+          "ancho": 46.0,
+          "alto": 88.0,
+          "profundidad": 58.0
+        },
+        "superficieHuellaCm2": 2668.0,
+        "color": "Blanco",
+        "colorVariante": null,
+        "colorFicha": "Blanco",
+        "colorConflicto": false,
+        "material": "Madera Haya",
+        "tapiz": "Cuero",
+        "patas": "Madera",
+        "caracteristicas": "Requiere armado",
+        "ensamblado": "Totalmente ensamblado",
+        "modelo": "559085",
+        "estiloDeclarado": null,
+        "pesoMaximoDeclarado": null,
+        "descripcion": "Silla De Comedor Lowe Bone De Cuero Blanco Con Patas De Madera"
+      },
+      "especificacionesOriginales": [
+        {
+          "nombre": "Material del tapiz",
+          "valor": "Cuero"
+        },
+        {
+          "nombre": "Material de las patas",
+          "valor": "Madera"
+        },
+        {
+          "nombre": "Garantía del proveedor en meses",
+          "valor": "12"
+        },
+        {
+          "nombre": "Criterios de Sostenibilidad",
+          "valor": "Producción Sustentable"
+        },
+        {
+          "nombre": "Material",
+          "valor": "Madera Haya"
+        },
+        {
+          "nombre": "Modelo",
+          "valor": "559085"
+        },
+        {
+          "nombre": "Hecho en",
+          "valor": "Vietnam"
+        },
+        {
+          "nombre": "Características",
+          "valor": "Requiere armado"
+        },
+        {
+          "nombre": "Color",
+          "valor": "Blanco"
+        },
+        {
+          "nombre": "Ancho",
+          "valor": "46 cm"
+        },
+        {
+          "nombre": "Tipo de ensamblado",
+          "valor": "Totalmente ensamblado"
+        },
+        {
+          "nombre": "Alto",
+          "valor": "88 cm"
+        },
+        {
+          "nombre": "Profundidad",
+          "valor": "58 cm"
+        },
+        {
+          "nombre": "Tipo",
+          "valor": "Comedor"
+        }
+      ],
+      "especificacionesVariante": [],
+      "alertasComerciales": [
+        "clasificacion_incompleta",
+        "unidades_cero_sin_confirmacion_fisica"
+      ]
+    }
+  ]
+}

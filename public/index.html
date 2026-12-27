@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f3ec">
+  <title>AISHA · Tu asesora de interiores</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="/" aria-label="AISHA inicio">aisha<span>.</span><small>INTERIORES</small></a>
+    <div class="header-actions">
+      <span id="model-status" class="status"><i></i> Comprobando conexión</span>
+      <button type="button" id="access-btn" class="quiet">Acceso</button>
+      <button type="button" id="reset-btn" class="quiet">Nueva charla</button>
+    </div>
+  </header>
+  <nav class="mobile-tabs" aria-label="Secciones">
+    <button id="tab-chat" type="button" aria-selected="true">Conversación</button>
+    <button id="tab-catalog" type="button" aria-selected="false">Catálogo <span id="mobile-count">20</span></button>
+  </nav>
+  <main class="workspace">
+    <section id="chat-panel" class="chat-panel">
+      <div class="chat-head">
+        <div class="avatar" aria-hidden="true">a.</div>
+        <div>
+          <h1>Conversemos sobre tu espacio.</h1>
+          <p>Asesoría de interiores · Piloto de sillas</p>
+        </div>
+      </div>
+      <div class="chat-scroll" id="messages" role="log" aria-live="polite" aria-label="Conversación con AISHA">
+        <div class="welcome" id="welcome">
+          <div class="eyebrow">DA EL PRIMER PASO</div>
+          <h2>Encuentra la silla<br>que encaja contigo.</h2>
+          <p>Cuéntame cómo es tu ambiente, comparte una foto o dime qué presupuesto y medidas necesitas. Te ayudaré a encontrar opciones reales.</p>
+          <div class="suggestions">
+            <button type="button" class="suggestion">Busco 4 sillas, hasta S/ 2.000 en total.</button>
+            <button type="button" class="suggestion">Mi mesa es de madera clara. ¿Qué sillas combinan?</button>
+            <button type="button" class="suggestion">Necesito una silla de máximo 50 cm de ancho.</button>
+          </div>
+        </div>
+      </div>
+      <div id="chat-error" class="error" role="alert" hidden></div>
+      <form id="chat-form" class="composer">
+        <details class="constraints" id="constraints">
+          <summary>Medidas y presupuesto <span id="constraints-status">Opcional</span></summary>
+          <div class="constraints-grid">
+            <label>Presupuesto total (S/)<input type="number" id="budget" min="1" max="1000000" step="0.01" placeholder="2000"></label>
+            <label>Cantidad de sillas<input type="number" id="qty" min="1" max="100" step="1" placeholder="4"></label>
+            <label>Ancho máx. por silla (cm)<input type="number" id="width" min="1" max="1000" step="0.5" placeholder="50"></label>
+            <label>Fondo máx. por silla (cm)<input type="number" id="depth" min="1" max="1000" step="0.5" placeholder="60"></label>
+          </div>
+        </details>
+        <div id="photo-preview" class="photo-preview" hidden><img id="photo-img" alt="Foto adjunta del ambiente"><div><b>Foto seleccionada</b><small>Se enviará a DeepSeek solo al pulsar enviar.</small></div><button type="button" id="remove-photo" aria-label="Quitar foto">×</button></div>
+        <div class="input-row">
+          <label class="attach" for="photo-input" title="Adjuntar foto" aria-label="Adjuntar foto">＋<input id="photo-input" type="file" accept="image/jpeg,image/png,image/webp" hidden></label>
+          <textarea id="message" rows="2" maxlength="1800" placeholder="Cuéntame qué tienes en mente…" aria-label="Mensaje" autocomplete="off"></textarea>
+          <button id="send" class="send" type="submit" aria-label="Enviar mensaje">Enviar <span>↗</span></button>
+        </div>
+        <p class="privacy">No se generan imágenes. Si adjuntas una foto, se comparte con DeepSeek para analizarla.</p>
+      </form>
+      <div class="diagnostics">
+        <span id="telemetry">Modelo: DeepSeek Flash</span>
+        <button type="button" id="export-btn">Guardar prueba</button>
+      </div>
+    </section>
+    <aside id="catalog-panel" class="catalog-panel" aria-label="Catálogo de sillas">
+      <div class="catalog-head">
+        <div><div class="eyebrow">SELECCIÓN FALABELLA PERÚ</div><h2>Sillas de comedor</h2></div>
+        <span class="catalog-count" id="count">20</span>
+      </div>
+      <div class="catalog-controls"><input id="search" type="search" placeholder="Buscar por nombre, color o material" aria-label="Buscar sillas"><select id="sort" aria-label="Ordenar catálogo"><option value="original">Selección</option><option value="low">Menor precio</option><option value="high">Mayor precio</option><option value="width">Menor ancho</option></select></div>
+      <p id="catalog-note" class="catalog-note">Precios de consulta, no en tiempo real. Confirma stock y precio en Falabella.</p>
+      <div id="catalog-grid" class="catalog-grid"><p>Cargando el catálogo...</p></div>
+    </aside>
+  </main>
+  <dialog id="access-dialog">
+    <form method="dialog" class="access-card">
+      <h2>Acceso al piloto</h2>
+      <p>Si configuraste una clave de acceso en el servidor, introdúcela aquí. No es tu API key de DeepSeek.</p>
+      <label>Clave del piloto<input type="password" id="pilot-token" autocomplete="off" placeholder="Clave de acceso"></label>
+      <div class="dialog-actions"><button value="cancel" class="quiet">Cancelar</button><button value="ok" class="primary">Usar clave</button></div>
+    </form>
+  </dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
