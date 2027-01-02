@@ -7,7 +7,7 @@ Se revisaron los módulos de AURAM en el commit de referencia ccb41c52cded7298e4
 
 ## Hallazgos
 - Mubly tenía 20 SKU únicos, todos con vendedor directo según la captura del 27/12/2026 y con tres dimensiones externas. El stock físico y precio actual no estaban confirmados.
-- El catálogo está en JSON local, sin Firestore conectado en este código. El proyecto Vercel llamado mubly contiene las variables Firebase de cliente (incluida FIREBASE_PROJECT_ID) y RUNWARE_API_KEY. No consta una cuenta de servicio administrativa en sus variables visibles. No se comprobaron valores secretos ni permisos efectivos de Firestore.
+- El catálogo está en JSON local, sin Firestore conectado en este código. El proyecto Vercel llamado mubly contiene las variables Firebase de cliente (incluida FIREBASE_PROJECT_ID) y RUNWARE_API_KEY. No consta una cuenta de servicio administrativa en sus variables visibles. Se verificó únicamente el ID no secreto del proyecto Firebase: mubly-56009. No se leyeron claves API ni se comprobaron permisos efectivos de Firestore.
 - El programa original de DeepSeek se conserva. No se registró ningún nuevo consumo pagado.
 - El maestro contiene 41 secciones; se implementa el arranque de fases 34–35. Las fases siguientes requieren validar este piloto antes de activarse.
 
@@ -32,7 +32,7 @@ Se revisaron los módulos de AURAM en el commit de referencia ccb41c52cded7298e4
 No se ha ejecutado revisión gráfica del navegador, proveedor Runware real, Meta ni Firebase real.
 
 ## Activar piloto real
-1. Confirmar ID exacto del Firebase de Mubly (no AURAM) y configurar `AISHA_MUBLY_PROJECT_ID`, `FIREBASE_PROJECT_ID` y `AISHA_FIREBASE_SERVICE_ACCOUNT` como secretos fuera de GitHub. Validar permisos sobre colecciones AISHA.
+1. Utilizar el ID verificado mubly-56009 del Firebase de Mubly (no AURAM) y configurar `AISHA_MUBLY_PROJECT_ID`, `FIREBASE_PROJECT_ID` y `AISHA_FIREBASE_SERVICE_ACCOUNT` como secretos fuera de GitHub. Validar permisos sobre colecciones AISHA.
 2. Revalidar los 20 SKU, productos padre, vendedor, variante, fotos y precio/stock con fuente autorizada de Falabella/AR Engine; permiso explícito de uso de imágenes para AISHA. Mantener las capturas y fotos solo en entorno privado.
 3. Proporcionar RUNWARE_API_KEY en servidor. Crear archivo local `evidencia-piloto.json` con objeto por SKU: sku, productoId, vendedor, imagen (URL exacta), fechaVerificacion ISO (<24 h), identidadVerificada, varianteVerificada, imagenVerificada, archivoFoto, mime (image/jpeg/png/webp), colorComercialHex si consta realmente. Establecer AISHA_EVIDENCIA_PILOTO y AISHA_PERMISO_IMAGENES=si.
 4. Ejecutar `npm run piloto:interior -- --clasificar`. Revisar costos, cobertura, consistencia y alertas. Reprocesar solamente si cambia evidencia. No publicar resultados incompletos. Para almacenar, confirmar individualmente la escritura del piloto y usar `--escribir` con confirmación explícita (create-only; si ya existe un SKU, el commit falla de forma atómica).

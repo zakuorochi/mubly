@@ -73,7 +73,7 @@ for(const id of ['budget','qty','width','depth'])$(id).addEventListener('input',
 function clearPhoto(){state.photo=null;$('photo-consent').checked=false;$('photo-input').value='';$('photo-preview').hidden=true;$('photo-img').removeAttribute('src')}
 $('remove-photo').addEventListener('click',clearPhoto);
 $('photo-input').addEventListener('change',async e=>{
- const file=e.target.files[0];if(!file)return;
+ const file=e.target.files[0];if(!file)return;$('photo-consent').checked=false;
  if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>15*1024*1024){error('Selecciona una imagen JPG, PNG o WEBP de menos de 15 MB.');clearPhoto();return;}
  try{
   const bmp=await createImageBitmap(file);const ratio=Math.min(1,1024/Math.max(bmp.width,bmp.height));
@@ -102,7 +102,7 @@ $('chat-form').addEventListener('submit',async e=>{
  const pending=message('user',text||'Foto del ambiente',photo);
  const wait=el('div','thinking','AISHA está analizando tu solicitud…');$('messages').append(wait);scroll();
  try{
-  const res=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json','X-Aisha-Pilot-Token':state.token},body:JSON.stringify({message:text,photo,history:state.history,previous:state.requirements,manual:gatherManual()})});
+  const res=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json','X-Aisha-Pilot-Token':state.token},body:JSON.stringify({message:text,photo,consentimientoFoto:!!photo&&$('photo-consent').checked,history:state.history,previous:state.requirements,manual:gatherManual()})});
   let data;try{data=await res.json()}catch{throw Error('El servidor no devolvió una respuesta válida.')}
   if(!res.ok)throw Error(data.error||'No se pudo completar la consulta.');
   wait.remove();

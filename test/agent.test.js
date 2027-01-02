@@ -45,7 +45,7 @@ test('conserva contexto y campos manuales prevalecen',()=>{
 });
 test('imagen inline validada, solo texto o formatos admitidos',()=>{
  const png='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+X8V4AAAAASUVORK5CYII=';
- assert.equal(parseRequest({photo:png}).photo,png);
+ assert.equal(parseRequest({photo:png,consentimientoFoto:true}).photo,png);assert.throws(()=>parseRequest({photo:png}),{status:400});
  assert.throws(()=>parseRequest({photo:'https://host/a.png'}),{status:400});
  assert.throws(()=>parseRequest({photo:'data:image/png;base64,AAAA'}),{status:400});
  assert.throws(()=>parseRequest({message:''}),{status:400});
@@ -63,7 +63,7 @@ test('integración DeepSeek vía Runware: request simulado, foto, JSON y uso',as
  let request;
  const fake=async(url,opts)=>{request={url,body:JSON.parse(opts.body),auth:opts.headers.Authorization};return new Response(JSON.stringify({choices:[{finish_reason:'stop',message:{content:JSON.stringify({reply:'La silla Vintage es una alternativa.',requirements:{cantidad:1},recommendations:[{sku:'17763982',motivo:'Metal negro'}]})}}],usage:{prompt_tokens:1350,completion_tokens:80,total_tokens:1430,cost:0.0002505}}),{status:200})};
  const photo='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+X8V4AAAAASUVORK5CYII=';
- const out=await askDeepSeek({message:'¿Qué combina?',photo},{env:{RUNWARE_API_KEY:'fake-test-key'},fetchImpl:fake});
+ const out=await askDeepSeek({message:'¿Qué combina?',photo,consentimientoFoto:true},{env:{RUNWARE_API_KEY:'fake-test-key'},fetchImpl:fake});
  assert.equal(request.url,'https://api.runware.ai/v1/chat/completions');assert.equal(request.body.model,MODEL);assert.equal(request.body.thinking,undefined);assert.equal(request.auth,'Bearer fake-test-key');assert.equal(request.body.max_tokens,1100);assert.equal(out.provider,'runware');assert.equal(out.model,'deepseek:v4.1@flash-1214');assert.equal(request.body.response_format.type,'json_object');assert.equal(request.body.messages.at(-1).content[1].image_url.url,photo);assert.equal(out.recommendations[0].sku,'17763982');assert.equal(out.usage.total,1430);assert.equal(out.usage.costUsd,0.0002505);
 });
 test('maneja respuesta vacía y error del proveedor',async()=>{

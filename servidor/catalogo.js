@@ -3,6 +3,7 @@ import {construirMatriz} from '../lib/matriz-interior.js';
 // Only explicit, confirmed Mubly project credentials are permitted; no implicit ADC/project fallback.
 export function configuracionFirebase(env=process.env){
  const id=env.AISHA_MUBLY_PROJECT_ID;
+ if(id&&id!=='mubly-56009')throw Error('solo_se_permite_firebase_mubly_56009');
  if(!id||!env.AISHA_FIREBASE_SERVICE_ACCOUNT)throw Error('firebase_mubly_admin_no_configurado');
  const account=JSON.parse(env.AISHA_FIREBASE_SERVICE_ACCOUNT);
  if(!account.project_id||account.project_id!==id||env.FIREBASE_PROJECT_ID!==id||!account.client_email||!account.private_key)throw Error('proyecto_firebase_no_coincide');
