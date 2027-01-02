@@ -4,3 +4,6 @@
 .vercel/
 node_modules/
 *.log
+
+/piloto-interior-local.json
+/evidencia-piloto*.json

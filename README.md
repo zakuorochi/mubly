@@ -50,3 +50,6 @@ Consulta CASOS_DE_PRUEBA.md para comprobar la versatilidad del agente y exportar
 - La interfaz se ha validado sintácticamente y mediante endpoints HTTP locales; el navegador gráfico de este entorno no estaba instalado para una prueba visual completa. El proyecto se despliega en Vercel desde la rama main.
 - La integración técnica de DeepSeek vía Runware se ha probado mediante un proveedor de prueba local; no se ha medido latencia, calidad o costo real de DeepSeek.
 - No modifica AURAM, su catálogo ni las bases de datos. La versión anterior de Mubly permanece en el historial Git.
+
+## Nueva rama: Interior Engine V1
+Consulta [la auditoría, pruebas y procedimiento del piloto matemático](docs/AISHA-INTERIOR-V1.md). `npm run piloto:interior` prepara los 20 documentos de forma local sin generar resultados visuales inventados ni modificar Firebase. El despliegue y la generación masiva requieren validar el piloto primero.

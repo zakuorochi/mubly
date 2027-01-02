@@ -70,7 +70,7 @@ function constraintLabel(){
  $('constraints-status').title=t.length?'Requisitos aplicados; los campos manuales tienen prioridad.':'';
 }
 for(const id of ['budget','qty','width','depth'])$(id).addEventListener('input',constraintLabel);
-function clearPhoto(){state.photo=null;$('photo-input').value='';$('photo-preview').hidden=true;$('photo-img').removeAttribute('src')}
+function clearPhoto(){state.photo=null;$('photo-consent').checked=false;$('photo-input').value='';$('photo-preview').hidden=true;$('photo-img').removeAttribute('src')}
 $('remove-photo').addEventListener('click',clearPhoto);
 $('photo-input').addEventListener('change',async e=>{
  const file=e.target.files[0];if(!file)return;
@@ -94,7 +94,7 @@ $('export-btn').addEventListener('click',()=>{
  const u=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='AISHA_prueba_'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);
 });
 $('chat-form').addEventListener('submit',async e=>{
- e.preventDefault();if(state.busy)return;const text=$('message').value.trim();const photo=state.photo;if(!text&&!photo){error('Escribe un mensaje o adjunta una foto.');return}
+ e.preventDefault();if(state.busy)return;const text=$('message').value.trim();const photo=state.photo;if(photo&&!$('photo-consent').checked){error('Autoriza el análisis de esta foto antes de enviarla.');return}if(!text&&!photo){error('Escribe un mensaje o adjunta una foto.');return}
  if(statusInfo.requiresToken){error('Falta configurar AISHA_PILOT_TOKEN en el servidor.');return}
  if(statusInfo.configured===false){error('Configura RUNWARE_API_KEY en el servidor para probar el agente. El catálogo sigue disponible.');return}
  if(statusInfo.protected&&!state.token){$('access-btn').click();return}
@@ -120,3 +120,34 @@ $('chat-form').addEventListener('submit',async e=>{
 });
 $('message').addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){$('chat-form').requestSubmit()}});
 load();
+
+// Pilot layout: works exclusively with measured rectangular furniture footprints.
+$('layout-btn').addEventListener('click',()=>{
+ $('room-product').replaceChildren(...state.catalog.map(p=>{const o=el('option','',p.nombre+' · '+p.matriz.dimensionesCm.ancho+' × '+p.matriz.dimensionesCm.profundidad+' cm');o.value=p.sku;return o;}));
+ $('layout-dialog').showModal();
+});
+$('room-close').addEventListener('click',()=>$('layout-dialog').close());
+$('room-add').addEventListener('click',()=>{
+ if($('room-blocks').children.length>=12)return;
+ const row=el('div','room-block');
+ for(const [key,label] of [['x','X'],['y','Y'],['ancho','Ancho'],['fondo','Fondo']]){
+   const l=el('label','',label);const i=el('input');i.type='number';i.required=true;i.min=key==='x'||key==='y'?'0':'1';i.dataset.key=key;l.append(i);row.append(l);
+ }
+ const del=el('button','quiet','Quitar');del.type='button';del.addEventListener('click',()=>{row.remove();$('room-confirm').checked=false});row.append(del);$('room-blocks').append(row);$('room-confirm').checked=false;
+});
+$('room-blocks').addEventListener('input',()=>$('room-confirm').checked=false);
+$('layout-form').addEventListener('submit',async e=>{
+ e.preventDefault();const canvas=$('room-canvas');canvas.hidden=true;$('room-result').textContent='Comprobando medidas…';
+ const rects=[...$('room-blocks').children].map(r=>Object.fromEntries([...r.querySelectorAll('input')].map(i=>[i.dataset.key,i.valueAsNumber])));
+ try{
+  const res=await fetch('/api/distribucion',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({espacio:{anchoCm:$('room-width').valueAsNumber,fondoCm:$('room-depth').valueAsNumber,obstaculos:rects,aperturas:[],aperturasConfirmadas:$('room-confirm').checked},items:[{sku:$('room-product').value,cantidad:$('room-qty').valueAsNumber}]})});const data=await res.json();
+  if(!res.ok)throw Error(data.error);
+  if(data.estado!=='propuesta'){$('room-result').textContent=(data.motivos||[]).join('. ')||'No hallé una distribución con los espacios de paso reservados. Prueba menos piezas o revisa medidas.';return;}
+  $('room-result').textContent='Propuesta orientativa con '+data.pasoCm+' cm de separación. '+data.advertencia;
+  canvas.hidden=false;
+  const ctx=canvas.getContext('2d'),{anchoCm:w,fondoCm:h}=data.ambiente,scale=Math.min(450/w,350/h),ox=(500-w*scale)/2,oy=(400-h*scale)/2;
+  ctx.clearRect(0,0,500,400);ctx.fillStyle='#f6f3ec';ctx.fillRect(ox,oy,w*scale,h*scale);ctx.strokeStyle='#36584c';ctx.lineWidth=2;ctx.strokeRect(ox,oy,w*scale,h*scale);
+  const draw=(r,fill,label)=>{const x=ox+r.x*scale,y=oy+r.y*scale;ctx.fillStyle=fill;ctx.fillRect(x,y,r.ancho*scale,r.fondo*scale);ctx.strokeStyle='#36584c';ctx.strokeRect(x,y,r.ancho*scale,r.fondo*scale);ctx.fillStyle='#19352d';ctx.font='12px system-ui';ctx.textAlign='center';ctx.fillText(label,x+r.ancho*scale/2,y+r.fondo*scale/2+4,r.ancho*scale-4);};
+  data.obstaculos.forEach(r=>draw(r,'#d8b9a3','Libre'));data.ubicaciones.forEach(r=>draw(r,'#a2b9a7','S'+r.unidad));
+ }catch(err){$('room-result').textContent=err.message||'No se pudo calcular la distribución';}
+});

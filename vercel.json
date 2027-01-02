@@ -2,15 +2,37 @@
   "buildCommand": "npm run build",
   "outputDirectory": "public",
   "functions": {
-    "api/chat.js": {"maxDuration": 60, "includeFiles": "data/catalog.json"},
-    "api/catalog.js": {"includeFiles": "data/catalog.json"},
-    "api/status.js": {"includeFiles": "data/catalog.json"}
+    "api/chat.js": {
+      "maxDuration": 60,
+      "includeFiles": "data/catalog.json"
+    },
+    "api/catalog.js": {
+      "includeFiles": "data/catalog.json"
+    },
+    "api/status.js": {
+      "includeFiles": "data/catalog.json"
+    },
+    "api/distribucion.js": {
+      "includeFiles": "data/catalog.json"
+    }
   },
   "headers": [
-    {"source": "/(.*)", "headers": [
-      {"key": "X-Content-Type-Options", "value": "nosniff"},
-      {"key": "Referrer-Policy", "value": "no-referrer"},
-      {"key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://media.falabella.com https://media.falabella.com.pe; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"}
-    ]}
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://media.falabella.com https://media.falabella.com.pe; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+        }
+      ]
+    }
   ]
 }

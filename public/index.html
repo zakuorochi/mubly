@@ -12,6 +12,7 @@
     <a class="brand" href="/" aria-label="AISHA inicio">aisha<span>.</span><small>INTERIORES</small></a>
     <div class="header-actions">
       <span id="model-status" class="status"><i></i> Comprobando conexión</span>
+      <button type="button" id="layout-btn" class="quiet">Distribución</button>
       <button type="button" id="access-btn" class="quiet">Acceso</button>
       <button type="button" id="reset-btn" class="quiet">Nueva charla</button>
     </div>
@@ -52,7 +53,7 @@
             <label>Fondo máx. por silla (cm)<input type="number" id="depth" min="1" max="1000" step="0.5" placeholder="60"></label>
           </div>
         </details>
-        <div id="photo-preview" class="photo-preview" hidden><img id="photo-img" alt="Foto adjunta del ambiente"><div><b>Foto seleccionada</b><small>Se enviará a Runware (DeepSeek) solo al pulsar enviar.</small></div><button type="button" id="remove-photo" aria-label="Quitar foto">×</button></div>
+        <div id="photo-preview" class="photo-preview" hidden><img id="photo-img" alt="Foto adjunta del ambiente"><div><b>Foto seleccionada</b><small>Se enviará a Runware (DeepSeek) solo al pulsar enviar.</small><label><input type="checkbox" id="photo-consent"> Autorizo el análisis de esta foto.</label></div><button type="button" id="remove-photo" aria-label="Quitar foto">×</button></div>
         <div class="input-row">
           <label class="attach" for="photo-input" title="Adjuntar foto" aria-label="Adjuntar foto">＋<input id="photo-input" type="file" accept="image/jpeg,image/png,image/webp" hidden></label>
           <textarea id="message" rows="2" maxlength="1800" placeholder="Cuéntame qué tienes en mente…" aria-label="Mensaje" autocomplete="off"></textarea>
@@ -81,6 +82,25 @@
       <p>Si configuraste una clave de acceso en el servidor, introdúcela aquí. No es tu API key de Runware.</p>
       <label>Clave del piloto<input type="password" id="pilot-token" autocomplete="off" placeholder="Clave de acceso"></label>
       <div class="dialog-actions"><button value="cancel" class="quiet">Cancelar</button><button value="ok" class="primary">Usar clave</button></div>
+    </form>
+  </dialog>
+  <dialog id="layout-dialog">
+    <form id="layout-form" class="access-card">
+      <h2>Distribuye tu espacio</h2>
+      <p>Prueba geométrica con las sillas del piloto. No confirma disponibilidad comercial.</p>
+      <div class="constraints-grid">
+        <label>Ancho del ambiente (cm)<input id="room-width" type="number" min="100" max="2000" required value="400"></label>
+        <label>Fondo del ambiente (cm)<input id="room-depth" type="number" min="100" max="2000" required value="350"></label>
+        <label>Silla del piloto<select id="room-product" required></select></label>
+        <label>Cantidad<input id="room-qty" type="number" min="1" max="12" required value="4"></label>
+      </div>
+      <p>Marca las zonas que deben quedar libres: puertas, muebles existentes y obstáculos. Coordenadas desde la esquina superior izquierda, en cm.</p>
+      <div id="room-blocks"></div>
+      <button class="quiet" id="room-add" type="button">+ Añadir zona libre</button>
+      <label class="room-confirm"><input type="checkbox" id="room-confirm" required> He indicado todas las zonas que deben quedar libres (o no existen).</label>
+      <div class="dialog-actions"><button type="button" class="quiet" id="room-close">Cerrar</button><button type="submit" class="primary">Proponer distribución</button></div>
+      <p id="room-result" role="status"></p>
+      <canvas id="room-canvas" width="500" height="400" hidden aria-label="Plano esquemático del espacio"></canvas>
     </form>
   </dialog>
   <script type="module" src="/app.js"></script>

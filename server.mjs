@@ -3,7 +3,8 @@ import fs from 'node:fs/promises';
 import chat from './api/chat.js';
 import catalog from './api/catalog.js';
 import status from './api/status.js';
-const routes={'/api/chat':chat,'/api/catalog':catalog,'/api/status':status};
+import distribucion from './api/distribucion.js';
+const routes={'/api/chat':chat,'/api/catalog':catalog,'/api/status':status,'/api/distribucion':distribucion};
 const files={'/':'index.html','/index.html':'index.html','/app.js':'app.js','/styles.css':'styles.css'};
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8'};
 const server=http.createServer(async(req,res)=>{
